@@ -30,8 +30,21 @@ export interface SocialLinks {
   email?: string;
 }
 
+/**
+ * Ficha de presentación (por ejemplo, la diapositiva del docente en la clase inicial).
+ * No se muestra en el sitio: se publica en /cv.json para otras aplicaciones.
+ */
+export interface Presentation {
+  /** Lo que motiva el trabajo, en una frase. */
+  focus: string;
+  interests: string;
+  hobbies: string;
+}
+
 export interface ResumeData {
   name: string;
+  /** Título corto bajo el nombre (cargo y grado). */
+  headline: string;
   location: string;
   languages: string[];
   summary: string;
@@ -41,11 +54,13 @@ export interface ResumeData {
   experience: Experience[];
   volunteering: Volunteering[];
   education: Education[];
+  presentation: Presentation;
 }
 
 // --- ESPAÑOL ---
 export const resumeDataEs: ResumeData = {
   name: "Roberto Andrés Moreno Pérez",
+  headline: "Tech Lead & Magíster en Ciencias de la Computación",
   location: "Gran Santiago, Chile",
   languages: ["Español (nativo)", "Inglés (B2, nivel universitario)"],
   summary: "Ingeniero de software y docente de Ingeniería de Software en DUOC UC. Más de 15 años desarrollando soluciones backend robustas y liderando equipos técnicos de hasta 15 personas, con experiencia en el sector bancario, startups y arquitecturas cloud en AWS.",
@@ -195,12 +210,18 @@ export const resumeDataEs: ResumeData = {
       degree: "Informática (estudios incompletos)",
       period: "2006 – 2012"
     }
-  ]
+  ],
+  presentation: {
+    focus: "Que el código no solo funcione, sino que resuelva problemas de negocio reales.",
+    interests: "La investigación, el cierre de la brecha tecnológica, la docencia y el desarrollo.",
+    hobbies: "Leer, series, ciencia ficción, anime, manga y novelas ligeras; caminar y recorrer el mundo."
+  }
 };
 
 // --- ENGLISH ---
 export const resumeDataEn: ResumeData = {
   name: "Roberto Andrés Moreno Pérez",
+  headline: "Tech Lead & M.Sc. in Computer Science",
   location: "Greater Santiago, Chile",
   languages: ["Spanish (Native)", "English (B2, university level)"],
   summary: "Software engineer and Software Engineering instructor at DUOC UC. Over 15 years building robust backend solutions and leading technical teams of up to 15 people, with experience in banking, startups and AWS cloud architectures.",
@@ -345,7 +366,12 @@ export const resumeDataEn: ResumeData = {
       degree: "Informatics (incomplete studies)",
       period: "2006 – 2012"
     }
-  ]
+  ],
+  presentation: {
+    focus: "Code that doesn't just work, but solves real business problems.",
+    interests: "Research, closing the technology gap, teaching and software development.",
+    hobbies: "Reading, TV series, science fiction, anime, manga and light novels; walking and traveling the world."
+  }
 };
 
 // --- UI LABELS ---
