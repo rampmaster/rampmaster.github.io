@@ -75,6 +75,7 @@ export const resumeDataEs: ResumeData = {
     "Symfony",
     "Laravel",
     "Python",
+    "Web scraping (Beautiful Soup, PEAR)",
     "Java / Spring Boot",
     "TypeScript",
     "React",
@@ -123,6 +124,7 @@ export const resumeDataEs: ResumeData = {
         "Coordiné equipos de hasta 15 personas, entre desarrolladores internos y proveedores externos.",
         "Lideré el Sistema de Desarrollo Corporativo y el Sistema de Licitaciones BEX, con más de 14.000 usuarios entre personal del banco y proveedores para procesos de auditoría y compras menores.",
         "Implementé una arquitectura cloud híbrida en AWS (EC2, S3, MySQL) integrada con infraestructura privada.",
+        "Desarrollé tareas de automatización de procesos y scraping de datos.",
         "Ordené el ciclo de desarrollo en ventanas de entrega mensuales y reemplacé proveedores de bajo rendimiento.",
         "Introduje metodologías ágiles, revisión de código y los primeros pasos de CI/CD y testing automatizado."
       ]
@@ -145,6 +147,7 @@ export const resumeDataEs: ResumeData = {
       period: "2012 – 2023",
       description: "Desarrollo de soluciones de software a medida, con dedicación parcial. Equipo de 2 personas fijas y hasta 10 por proyecto.",
       highlights: [
+        "En los primeros proyectos desarrollé soluciones de web scraping con Python (Beautiful Soup), PHP y PEAR: La Juguera, agregador de ofertas, y Quiero Eventos, agregador de eventos.",
         "Proyecto ASELA, financiado por el BID.",
         "Implementación de una red de vigilancia para el Obispado de San Bernardo.",
         "Creación de RadioFranja sobre infraestructura híbrida."
@@ -158,6 +161,7 @@ export const resumeDataEs: ResumeData = {
       highlights: [
         "Plataforma con capacidad instalada de más de 20 millones de correos por día.",
         "Desarrollé los módulos de envío masivo y mejoré el soporte de envíos con múltiples fuentes de datos.",
+        "Realicé tareas de automatización y scraping de datos.",
         "Lideré la creación de Fidelizador Relay, servicio para despachos personalizados.",
         "Implementé el flujo de correo personalizado bajo demanda."
       ]
@@ -231,6 +235,7 @@ export const resumeDataEn: ResumeData = {
     "Symfony",
     "Laravel",
     "Python",
+    "Web scraping (Beautiful Soup, PEAR)",
     "Java / Spring Boot",
     "TypeScript",
     "React",
@@ -279,6 +284,7 @@ export const resumeDataEn: ResumeData = {
         "Coordinated teams of up to 15 people, combining in-house developers and external vendors.",
         "Led the Corporate Development System and the BEX Procurement System, serving over 14,000 bank staff and vendor users for audit and minor-purchase processes.",
         "Implemented a hybrid cloud architecture on AWS (EC2, S3, MySQL) integrated with private infrastructure.",
+        "Developed process automation and data scraping tasks.",
         "Organized the development cycle into monthly release windows and replaced underperforming vendors.",
         "Introduced agile practices, code reviews and the first steps of CI/CD and automated testing."
       ]
@@ -301,6 +307,7 @@ export const resumeDataEn: ResumeData = {
       period: "2012 – 2023",
       description: "Custom software development, part-time. Core team of 2 and up to 10 people per project.",
       highlights: [
+        "In the early projects, built web scraping solutions with Python (Beautiful Soup), PHP and PEAR: La Juguera, a deals aggregator, and Quiero Eventos, an events aggregator.",
         "ASELA project, funded by the Inter-American Development Bank (IDB).",
         "Deployed a surveillance network for the Diocese of San Bernardo.",
         "Built RadioFranja on hybrid infrastructure."
@@ -314,6 +321,7 @@ export const resumeDataEn: ResumeData = {
       highlights: [
         "Platform with an installed capacity of over 20 million emails per day.",
         "Developed the bulk-sending modules and improved support for sends with multiple data sources.",
+        "Carried out automation and data scraping tasks.",
         "Led the creation of Fidelizador Relay, a service for customized email dispatches.",
         "Implemented the on-demand personalized email flow."
       ]
